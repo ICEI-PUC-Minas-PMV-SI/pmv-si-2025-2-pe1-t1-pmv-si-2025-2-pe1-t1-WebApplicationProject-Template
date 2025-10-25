@@ -1,54 +1,47 @@
 # Introdução
 
-Imagine que você deseja apresentar este projeto para investidores que deverão decidir se investem ou não no desenvolvimento da sua ferramenta.
+A revolução digital tem transformado profundamente a forma como as pessoas interagem, aprendem e consomem serviços, abrindo espaço para novos modelos de colaboração e troca de conhecimento. Esse movimento se intensificou durante a pandemia de Covid-19, quando redes sociais e plataforma digitais se consolidaram como canais fundamentais para compartilhamento de informações e soluções coletivas. Nesse cenário, cresce a relevância de iniciativas que utilizem a tecnologia como meio de conectar indivíduos e valorizar suas habilidades.
 
-A **Introdução** consiste das etapas: *Contextualização -- Definição do problema -- Definição dos Objetivos -- Justificativa*, e tem como função situar o seu trabalho dentro de um contexto de mercado e mostrar a importância da sua proposta para resolver a dor de um usuário.
+Paralelamente, o Brasil enfrenta desafios estruturais relacionados ao mercado de trabalho. De acordo com o IBGE (2024), a taxa de informalidade atinge 37,8% da população ocupada, enquanto o desemprego permanece mais elevado entre pessoas com menor escolaridade. Essa realidade expõe não apenas a dificuldade de monetização de talentos individuais, mas também a exclusão de uma parcela significativa da população que não consegue acessar serviços essenciais devido a restrições financeiras.
 
-A Contextualização deve situar sem projeto em um determinado contexto de mercado, a fim de fornecer informações adicionais que possam ajudar a entender melhor o assunto que você irá abordar. Serve também para definir a relevância do seu assunto, uma vez que mostra o tamanho do mercado em que se está inserido. Ela pode envolver a análise de vários aspectos, como o ambiente histórico, cultural, político e social em que o problema a ser atacado surgiu.
-
-Escreva de 2 a 3 parágrafos para contetualizar o seu projeto.
+Nesse contexto, a criação de uma plataforma que permita a troca de habilidades por meio de um sistema de créditos virtuais surge como uma alternativa inovadora. A Trade Skills além de  propor democratizar o acesso a serviços e oportunidades de capacitação, fortalece a economia colaborativa, promove a inclusão social e contribui para a valorização de talentos que por muitas vezes, permanecem invisíveis no mercado tradicional.
 
 ## Problema
 
-Nesse momento você deve apresentar o problema que a sua aplicação deve resolver. No entanto, **não** é a hora de comentar sobre a solução/aplicação.
+Muitas pessoas possuem habilidades específicas, como consertar computadores, dar aulas de violão, fazer montagem e desmontagem de móveis, mas nem sempre conseguem monetizar ou utilizar esses talentos. Em contrapartida, há pessoas que não têm dinheiro suficiente para custear esses serviços ou não querem pagar o preço de mercado por eles.  
 
-Descreva também o contexto em que essa aplicação será usada, se  houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de fato existir, pois ainda não é a hora de apresentar requisitos detalhados ou projetos.
-
-Nesse momento, o grupo pode optar por fazer uso  de ferramentas como Design Thinking, que permite um olhar de ponta a ponta para o problema.
-
-> **Links Úteis**:
-> - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz Certezas, Suposições e Dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
+Nesse contexto, a presente proposta de um sistema web busca preencher essa lacuna: em vez de usar dinheiro, a "moeda" é a habilidade, com isto, a plataforma visa estabelecer um modelo de economia colaborativa, fomentando uma comunidade mais inclusiva e autossustentável. 
 
 ## Objetivos
 
-Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. 
+### Objetivo geral
 
-Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
- 
-> **Links Úteis**:
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+O objetivo geral do projeto é desenvolver um software que possibilite a troca de habilidades entre usuários, utilizando um sistema de créditos virtuais como alternativa ao pagamento financeiro tradicional, com foco em promover inclusão, colaboração e acesso democrático a serviços e conhecimentos.
+
+### Objetivos específicos
+Os objetivos específicos do projeto são:
+
+* Criar uma plataforma intuítiva que permita o cadastro e a busca de habilidades de forma eficiente, aumentando as chances de trocas bem sucedidas.
+* Fomentar um ambiente colaborativo e inclusivo que incentive os usuários a acumular créditos, viabilizando o acesso a novas habilidades e fortalecendo o senso de comunidade. 
+* Implementar um sistema de avaliações que possibilite aos usuários avaliarem uns aos outros após as trocas, incentivando a qualidade dos serviços e o bom comportamento na plataforma. 
 
 ## Justificativa
 
-Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
+A escolha do projeto Trade Skills foi motivada pela necessidade de enfrentar os desafios estruturais do mercado de trabalho brasileiro, como a <strong> alta taxa de informalidade</strong> (37,8% segundo IBGE 2024) e a <strong>dificuldade de monetização de talentos individuais</strong>, que coexistem com as <strong> restrições financeiras de parte da população para acessar serviços essenciais</strong>. Identificamos, assim, uma lacuna social a ser preenchida pela economia colaborativa e pela revolução digital.
 
-Lembre-se de pesquisar e utilizar números que justifiquem por que é importante que tal problema seja resolvido ou que mostrem o impacto do problema na vida das pessoas.
-
-O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
-
-> **Links Úteis**:
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+O projeto tem como função principal o desenvolvimento de um software que estabelece um modelo de troca de habilidades e conhecimentos, utilizando créditos virtuais em vez de dinheiro. Destinado a jovens, adultos e idosos com letramento digital básico, a plataforma visa democratizar o acesso a serviços e capacitação, promovendo inclusão e a valorização de talentos entre consumidores e provedores de habilidades na comunidade.
 
 ## Público-Alvo
 
-Descreva quem serão as pessoas que usarão a sua aplicação indicando os diferentes perfis. O objetivo aqui não é definir quem serão os clientes ou quais serão os papéis dos usuários na aplicação. A ideia é, dentro do possível, conhecer um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações hierárquicas, etc.
+O sistema é projetado para acolher um público-alvo que engloba <strong>jovens, adultos e idosos</strong>, estabelecendo como critério fundamental ser <strong>maior de idade</strong> e possuir o <strong>letramento digital básico</strong> necessário para a navegação e interação eficaz com a plataforma. A ausência de transações monetárias estabelece a troca de habilidades como mecanismo econômico fundamental e a colaboração como o principal motor de engajamento dos usuários.
 
-Adicione informações sobre o público-alvo por meio de uma descrição textual, diagramas de personas e mapa de stakeholders.
+Dentro desse público, destacam-se dois perfis de usuários: consumidores, interessados em acessar serviços e adquirir novos conhecimentos, sem custo monetário, atendendo tanto a necessidades práticas (como consertos e reparos) quanto ao desenvolvimento pessoal (como hobbies e aprendizado de idiomas ou música), e provedores de habilidades, que se interessam em compartilhar seus conhecimentos e talentos em troca de créditos, os quais poderão ser convertidos em serviços de interesse próprio. Ambos compartilham a motivação de integrar-se a uma comunidade colaborativa que promove o acesso democrático ao conhecimento e aos serviços. 
 
-> **Links Úteis**:
-> - [Público-alvo](https://blog.hotmart.com/pt-br/publico-alvo/)
-> - [Como definir o público alvo](https://exame.com/pme/5-dicas-essenciais-para-definir-o-publico-alvo-do-seu-negocio/)
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
-> - [Qual a diferença entre público-alvo e persona?](https://rockcontent.com/blog/diferenca-publico-alvo-e-persona/)
+## Metodologia
+
+O desenvolvimento do projeto Trade Skills será gerido por meio de uma abordagem ágil, utilizando o método **Kanban** para a gestão do fluxo de trabalho. As tarefas serão organizadas e monitoradas de forma contínua no **Trello**, garantindo visibilidade e a alocação eficiente de responsáveis.
+
+O controle de versão será feito com **Git**, utilizando o **VS Code** como ambiente de desenvolvimento colaborativo. O projeto manterá a integração contínua diretamente no **GitHub**.
+
+A comunicação e o alinhamento da equipe serão realizados via **Microsoft Teams**, onde ocorrerão reuniões de acompanhamento periódicas. O **WhatsApp** será reservado para resolver questões pontuais de forma ágil. A combinação dessas ferramentas garante a aplicação de práticas de desenvolvimento ágil, otimização de processos e uma colaboração eficiente entre todos os membros da equipe.
+
