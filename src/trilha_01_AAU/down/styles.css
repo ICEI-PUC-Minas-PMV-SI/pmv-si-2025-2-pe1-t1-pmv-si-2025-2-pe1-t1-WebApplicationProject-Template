@@ -1,0 +1,301 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.image-feed {
+  width: 100vw;
+  height: 100vh;
+  overflow-y: scroll;
+  outline: none;
+}
+
+.image-slide {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center center;
+  position: relative;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.image-slide:nth-child(8) {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.image-slide:nth-child(10) {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.button-next {
+  padding: 15px 20px;
+  font-family: "Mozilla-Text", sans-serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #e8e8e8;
+  background-color: #272727;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  bottom: 4rem;
+}
+
+.button-next:hover {
+  background-color: #353535;
+  color: white;
+  animation: slide-right-pulse 1.5s ease-in-out infinite;
+}
+
+.slide-content {
+  width: 90%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 4rem;
+  left: 5%;
+  z-index: 10;
+}
+
+@keyframes point-down {
+  0% {
+    transform: translate(-50%, -50%);
+  }
+  50% {
+    transform: translate(-50%, -35%);
+  }
+  100% {
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes slide-right-pulse {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.centered-arrow:hover,
+.centered-arrow2:hover {
+  animation: point-down 2s ease-in-out infinite;
+  cursor: pointer;
+}
+
+.slide-img-07 {
+  background-image: url("./images/compressed/04.jpg");
+}
+.slide-img-08 {
+  background-image: url("./images/compressed/04_invert.jpg");
+}
+.image-slide .background-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: 1;
+}
+
+.centered-arrow {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  font-size: 22rem;
+  color: rgb(31, 31, 31);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.centered-arrow2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  font-size: 20rem;
+  color: rgb(31, 31, 31);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.slide-text-10 {
+  position: absolute;
+  top: 82%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  width: 100%;
+  color: #000;
+  text-align: center;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  font-family: "Rubik 80s Fade", sans-serif;
+  font-size: 16rem;
+  font-weight: 400;
+  line-height: 100%;
+}
+
+.slide-text-11 {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  width: 90%;
+  color: #000;
+  text-align: center;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  font-family: "Rubik 80s Fade", sans-serif;
+  font-size: 4rem;
+  font-weight: 400;
+  line-height: 100%;
+}
+
+.slide-img-01,
+.slide-img-02,
+.slide-img-03,
+.slide-img-04,
+.slide-img-05,
+.slide-img-06,
+.slide-img-09,
+.slide-img-10,
+.slide-img-11,
+.slide-img-13,
+.slide-img-14 {
+  background-color: #000;
+}
+
+@media (max-width: 600px) {
+  .slide-img-01 .background-video,
+  .slide-img-02 .background-video,
+  .slide-img-03 .background-video,
+  .slide-img-04 .background-video,
+  .slide-img-05 .background-video,
+  .slide-img-06 .background-video,
+  .slide-img-09 .background-video,
+  .slide-img-10 .background-video,
+  .slide-img-11 .background-video,
+  .slide-img-13 .background-video,
+  .slide-img-14 .background-video {
+    display: none;
+  }
+
+  .slide-img-01 {
+    background-image: url("./images/compressed/01.jpg");
+    background-size: cover;
+    background-position: center center;
+  }
+
+  .slide-img-02 {
+    background-image: url("./images/compressed/01_invert.jpg");
+  }
+
+  .slide-img-03 {
+    background-image: url("./images/compressed/02.jpg");
+  }
+
+  .slide-img-04 {
+    background-image: url("./images/compressed/03.jpg");
+  }
+
+  .slide-img-05 {
+    background-image: url("./images/compressed/03_invert.jpg");
+  }
+
+  .slide-img-06 {
+    background-image: url("./images/compressed/02_invert.jpg");
+  }
+
+  .slide-img-09 {
+    background-image: url("./images/compressed/05.jpg");
+    background-size: cover;
+    background-position: center center;
+  }
+
+  .slide-img-10 {
+    background-image: url("./images/compressed/06.jpg");
+    background-size: cover;
+    background-position: center center;
+  }
+
+  .centered-arrow {
+    font-size: 10rem;
+  }
+
+  .centered-arrow2 {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    font-size: 10rem;
+    color: rgb(31, 31, 31);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    text-align: center;
+  }
+
+  .slide-text-10 {
+    font-size: 5rem;
+  }
+
+  .slide-img-11 {
+    background-image: url("./images/compressed/07_no_text.jpg");
+    background-size: cover;
+    background-position: center center;
+  }
+
+  .slide-text-11 {
+    top: 40%;
+    font-size: 3rem;
+  }
+
+  .slide-img-13 {
+    background-image: url("./images/compressed/08.jpg");
+    background-size: cover;
+    background-position: center center;
+  }
+  .slide-img-14 {
+    background-image: url("./images/compressed/08_invert.jpg");
+    background-size: cover;
+    background-position: center center;
+  }
+  .button-next {
+    font-size: 0.5rem;
+    padding: 10px 15px;
+  }
+
+  .slide-content {
+    justify-content: center;
+    bottom: 4rem;
+  }
+
+  .button-next {
+    font-size: 0.6rem;
+    padding: 12px 22px;
+  }
+
+  .slide-content {
+    justify-content: center;
+    bottom: 4rem;
+  }
+}

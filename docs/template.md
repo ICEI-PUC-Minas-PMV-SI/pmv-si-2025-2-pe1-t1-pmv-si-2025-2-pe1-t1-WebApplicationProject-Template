@@ -1,36 +1,61 @@
 # Template padrão do site
 
-Layout padrão do site (HTML e CSS) que será utilizado em todas as páginas com a definição de identidade visual, aspectos de responsividade e iconografia.
+Marupi pode ser dividida em duas estruturas distintas:
 
-Explique as guias de estilo utilizadas no seu projeto.
+1. A plataforma principal, que apresenta as características, funcionalidades e peculiaridades do ensino experimentado a partir de nossa solução. Uma landing page principal (home) é responsável pela introdução e contextualização ao usuário. As outras telas (painel e dashboard do usuário) serão dedicadas ao cumprimento dos requisitos funcionais do projeto (seleção e acompanhamento do progresso do usuário nas trilhas ofertadas).
+
+2. Trilha de aprendizado, que busca alguma imersão do usuário a partir de estratégias que variam conforme o conteúdo trabalhado. Desde o início pensamos em trilhas que refletissem visualidades distintas, pois dialógicas com cada conteúdo. O escape de todas as trilhas será feito a partir de um menu lateral, que permanecerá recolhido durante a trilha, mas prontamente acessível a partir de um clique em seu devido ícone representativo.
 
 ## Design
 
-Detalhe os layouts que serão utilizados. Apresente onde será colocado o logo do sistema. Defina os menus padrões, entre outras coisas.
+A logomarca será preferencialmente posicionada no topo do menu, ou no canto superior esquerdo da página.
 
+Todo o site será responsivo para dispositivos de resoluções distintas. Em algumas páginas, alguns elementos ou efeitos interativos (hovers que não sejam aplicados em botões, por exemplo) serão suprimidos para que o usuário experimente o melhor layout possível diante das limitações do tamanho de cada interface.
 
 ## Cores
 
-Apresente a paleta de cores que será utilizada. Uma ferramenta interessante para a criação de palestas de cores é o *Adobe Color* ([https://color.adobe.com/pt/create/color-wheel](https://color.adobe.com/pt/create/color-wheel)).
+As cores da plataforma mãe seguem a seguinte paleta de cores:
 
+/_ Global _/
+--default-white: #ffffff;
+--cool-gray-10: #f2f4f8;
+--cool-gray-20: #dde1e6;
+--cool-gray-30: #c1c7cd;
+--cool-gray-50: #878d96;
+--cool-gray-60: #697077;
+--cool-gray-90: #21272a;
+--primary-10: rgba(15, 98, 254, 0.10);
+--primary-30: #a6c8ff;
+--primary-60: #0f62fe;
+--primary-60-dark: #0c4fd0;
+--primary-90: #001d6c;
+--muted: #475569;
+--font-color: #21272a;
+
+Todas as trilhas foram encorajadas a utilizar a cor primária azul #0F62FE da plataforma em alguns elementos.
 
 ## Tipografia
 
-Apresente as fontes que serão utilizadas e sua função no site. As principais funções são: Título de página, Título de Seção, Rótulos de componentes e Corpo de Texto.
-
+--font-family: 'Roboto', 'Lato', Segoe UI', 'Helvetica Neue', Tahoma, Geneva, Verdana, sans-serif;
 
 ## Iconografia
 
-Defina os ícones que serão utilizados e suas respectivas funções.
+A iconografia da plataforma Marupi será fundamental para garantir uma navegação intuitiva e uma rápida associação de ideias, seguindo os princípios de clareza, simplicidade e consistência.
 
-Apresente os estilos CSS criados para cada um dos elementos apresentados.
-Outras seções podem ser adicionadas neste documento para apresentar padrões de componentes, de menus, etc.
+Todos os ícones seguirão um estilo visual unificado (ex: "outline" (vazados) ou "solid" (preenchidos)), evitando a mistura de estilos que pode poluir a interface.
 
+Utilizamos uma biblioteca, que está disponível em: [icon_marupi_library](img/icons.png)
 
-> **Links Úteis**:
->
-> -  [Como criar um guia de estilo de design da Web](https://edrodrigues.com.br/blog/como-criar-um-guia-de-estilo-de-design-da-web/#)
-> - [CSS Website Layout (W3Schools)](https://www.w3schools.com/css/css_website_layout.asp)
-> - [Website Page Layouts](http://www.cellbiol.com/bioinformatics_web_development/chapter-3-your-first-web-page-learning-html-and-css/website-page-layouts/)
-> - [Perfect Liquid Layout](https://matthewjamestaylor.com/perfect-liquid-layouts)
-> - [How and Why Icons Improve Your Web Design](https://usabilla.com/blog/how-and-why-icons-improve-you-web-design/)
+Os ícones serão empregados estrategicamente para:
+
+- Orientar a navegação (ex: o ícone de menu lateral nas trilhas, ícones do dashboard).
+
+- Indicar ações (ex: salvar, editar, avançar, voltar).
+
+- Representar status (ex: progresso concluído, alerta, informação).
+
+- Reforçar visualmente conceitos e categorias de conteúdo.
+
+## Observação
+
+Por motivos de lógica de implementação, o menu lateral da plataforma (presente em todas as trilhas) será implementado apenas na próxima etapa, já que sua implantação praticamente implicaria na finalização de todo o código javascript.

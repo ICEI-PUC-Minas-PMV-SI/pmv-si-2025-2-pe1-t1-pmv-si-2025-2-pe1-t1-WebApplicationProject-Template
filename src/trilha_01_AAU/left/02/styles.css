@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+body,
+html {
+  background-color: #f2f2f2;
+  min-height: 100vh;
+  height: auto;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 2rem 0;
+}
+
+.container-text {
+  display: flex;
+  flex-direction: column;
+  background-color: transparent;
+  border-radius: 8px;
+  width: 40vw;
+  min-width: auto;
+  max-width: 800px;
+  max-height: none;
+  overflow-y: visible;
+}
+
+.container-text h1 {
+  color: #323131;
+  font-family: Lato, sans-serif;
+  font-size: 2.5rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 3rem;
+  margin: 0;
+}
+
+.container-text p {
+  color: #323131;
+  font-family: Lato;
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 2rem;
+  text-align: justify;
+}
+
+.btn {
+  font-family: Lato, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fafafa;
+  text-decoration: none;
+  background-color: #323131;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  display: inline-block;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.btn:hover {
+  background-color: transparent;
+  color: #323131;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .container-text {
+    width: 90vw;
+    height: auto;
+    max-height: none;
+    padding: 1.5rem;
+    min-width: 0;
+    overflow: visible;
+  }
+
+  .container-text h1 {
+    font-size: 1.8rem;
+    line-height: 2.2rem;
+    overflow-wrap: break-word;
+  }
+
+  .container-text p {
+    font-size: 1rem;
+    line-height: 1.6rem;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container-text {
+    padding: 1.2rem;
+  }
+
+  .container-text h1 {
+    font-size: 1.5rem;
+    line-height: 1.9rem;
+  }
+
+  .container-text p {
+    font-size: 0.9rem;
+    line-height: 1.5rem;
+  }
+
+  .btn {
+    font-size: 0.6rem;
+    padding: 0.6rem 1.2rem;
+  }
+}

@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #323131;
+  min-height: 100vh;
+  height: auto;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 0;
+}
+
+.container-text {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 3rem;
+  border-radius: 8px;
+  width: 40vw;
+  min-width: 500px;
+}
+
+.container-text h1 {
+  color: #e8e8e8;
+  font-family: Lato, sans-serif;
+  font-size: 2.5rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 3rem;
+  margin: 0;
+}
+
+.container-text p {
+  color: #e8e8e8;
+  font-family: Lato;
+  font-size: 1.075rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.925rem;
+  text-align: justify;
+}
+
+.tree-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem 1.5rem;
+}
+
+.tree-list a {
+  font-family: Lato, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e8e8e8;
+  text-decoration: none;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.tree-list a:hover {
+  color: #468ee5;
+  padding-left: 10px;
+  text-decoration: underline;
+}
+
+.btn {
+  font-family: Lato, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  width: 100%;
+  color: #e8e8e8;
+  text-decoration: none;
+  background-color: transparent;
+  border: 2px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  margin-top: 1.5rem;
+  cursor: pointer;
+  display: inline-block;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  text-align: center;
+  align-self: center;
+}
+
+.btn:hover {
+  background-color: #e8e8e8;
+  color: #323131;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .container-text {
+    width: 90vw;
+    height: auto;
+    padding: 1.5rem;
+    min-width: 0;
+  }
+
+  .container-text h1 {
+    font-size: 1.8rem;
+    line-height: 2.2rem;
+    overflow-wrap: break-word;
+  }
+
+  .container-text p {
+    font-size: 1rem;
+    line-height: 1.6rem;
+  }
+
+  .btn {
+    font-size: 1rem;
+    align-self: center;
+  }
+
+  .tree-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .container-text {
+    padding: 1.2rem;
+  }
+
+  .container-text h1 {
+    font-size: 1.5rem;
+    line-height: 1.9rem;
+  }
+
+  .container-text p {
+    font-size: 0.9rem;
+    line-height: 1.5rem;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+    padding: 0.6rem 1.2rem;
+    width: 100%;
+  }
+
+  .tree-list {
+    grid-template-columns: 1fr;
+  }
+}
